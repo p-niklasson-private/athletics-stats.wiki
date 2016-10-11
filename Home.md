@@ -9,5 +9,5 @@ Here are some helper pages I need to get this flying:
 * [TryIt Editor](http://www.w3schools.com/html/tryit.asp?filename=tryhtml_basic_document)
 * [API coding examples](https://developers.google.com/chart/interactive/docs/examples)
 * [Interaction examples](https://developers.google.com/chart/interactive/docs/basic_interactivity)
-* [Example for accessing Cell data](http://stackoverflow.com/questions/33416048/access-a-certain-cell-in-google-visualization-table)
+* [Example of accessing Cell data](http://stackoverflow.com/questions/33416048/access-a-certain-cell-in-google-visualization-table)
 
