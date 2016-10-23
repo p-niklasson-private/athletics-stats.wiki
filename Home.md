@@ -1,9 +1,12 @@
 # Wiki:
 Here is the wiki for my project for handling statistics for athletics.
 
-All statistics dat are stored in the Google drive in [Google drive spreadsheets](https://drive.google.com/open?id=0Bwi3smTX0CfpZXdTUlhWZ09yeFU)
+All statistics data are stored in the Google drive in [Google drive spreadsheets](https://drive.google.com/open?id=0Bwi3smTX0CfpZXdTUlhWZ09yeFU)
 
 Using the [Google Visualization API](https://developers.google.com/chart/interactive/docs/reference) I want to create a nice table view that can be sorted or filtered.
+
+## Deployment
+* http://hanviken.niklassons.net/
 
 ## Links:
 Here are some helper pages I need to get this flying:
@@ -12,4 +15,6 @@ Here are some helper pages I need to get this flying:
 * [API coding examples](https://developers.google.com/chart/interactive/docs/examples)
 * [Interaction examples](https://developers.google.com/chart/interactive/docs/basic_interactivity)
 * [Example of accessing Cell data](http://stackoverflow.com/questions/33416048/access-a-certain-cell-in-google-visualization-table)
+* [W3.CSS](http://www.w3schools.com/w3css/default.asp)
+* [Icons](http://www.w3schools.com/icons/default.asp)
 
