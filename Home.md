@@ -21,4 +21,5 @@ Here are some helper pages I need to get this flying:
 * [W3.CSS](http://www.w3schools.com/w3css/default.asp)
 * [Icons](http://www.w3schools.com/icons/default.asp)
 * [Simple HTML DOM Parser](http://simplehtmldom.sourceforge.net/manual_api.htm)
+* [PdfToText](https://github.com/christian-vigh-phpclasses/PdfToText/blob/master/PdfToText.phpclass)
 
