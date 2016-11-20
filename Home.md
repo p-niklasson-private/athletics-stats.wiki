@@ -5,6 +5,9 @@ All statistics data are stored in the Google drive in [Google drive spreadsheets
 
 Using the [Google Visualization API](https://developers.google.com/chart/interactive/docs/reference) I want to create a nice table view that can be sorted or filtered.
 
+## Development
+* http://hanviken-dev.niklassons.net/
+
 ## Deployment
 * http://hanviken.niklassons.net/
 
@@ -17,4 +20,5 @@ Here are some helper pages I need to get this flying:
 * [Example of accessing Cell data](http://stackoverflow.com/questions/33416048/access-a-certain-cell-in-google-visualization-table)
 * [W3.CSS](http://www.w3schools.com/w3css/default.asp)
 * [Icons](http://www.w3schools.com/icons/default.asp)
+* [Simple HTML DOM Parser](http://simplehtmldom.sourceforge.net/manual_api.htm)
 
