@@ -11,15 +11,19 @@ Using the [Google Visualization API](https://developers.google.com/chart/interac
 ## Deployment
 * http://hanviken.niklassons.net/
 
-## Links:
+## Google API:
 Here are some helper pages I need to get this flying:
 * [Google Visualization API Reference](https://developers.google.com/chart/interactive/docs/reference)
-* [TryIt Editor](http://www.w3schools.com/html/tryit.asp?filename=tryhtml_basic_document)
 * [API coding examples](https://developers.google.com/chart/interactive/docs/examples)
 * [Interaction examples](https://developers.google.com/chart/interactive/docs/basic_interactivity)
+* [Charts sand controls](https://developers.google.com/chart/interactive/docs/gallery/controls)
 * [Example of accessing Cell data](http://stackoverflow.com/questions/33416048/access-a-certain-cell-in-google-visualization-table)
+
+## Layout and graphics
 * [W3.CSS](http://www.w3schools.com/w3css/default.asp)
 * [Icons](http://www.w3schools.com/icons/default.asp)
+
+## DOM parsers and PDF converters 
 * [Simple HTML DOM Parser](http://simplehtmldom.sourceforge.net/manual_api.htm)
 * [PdfToText](https://github.com/christian-vigh-phpclasses/PdfToText/blob/master/PdfToText.phpclass)
 
