@@ -11,7 +11,7 @@ Using the [Google Visualization API](https://developers.google.com/chart/interac
 ## Deployment
 * http://hanviken.niklassons.net/
 
-## Google API:
+## Google API
 Here are some helper pages I need to get this flying:
 * [Google Visualization API Reference](https://developers.google.com/chart/interactive/docs/reference)
 * [API coding examples](https://developers.google.com/chart/interactive/docs/examples)
