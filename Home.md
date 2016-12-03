@@ -16,7 +16,7 @@ Here are some helper pages I need to get this flying:
 * [Google Visualization API Reference](https://developers.google.com/chart/interactive/docs/reference)
 * [API coding examples](https://developers.google.com/chart/interactive/docs/examples)
 * [Interaction examples](https://developers.google.com/chart/interactive/docs/basic_interactivity)
-* [Charts sand controls](https://developers.google.com/chart/interactive/docs/gallery/controls)
+* [Charts and controls](https://developers.google.com/chart/interactive/docs/gallery/controls)
 * [Example of accessing Cell data](http://stackoverflow.com/questions/33416048/access-a-certain-cell-in-google-visualization-table)
 
 ## Layout and graphics
