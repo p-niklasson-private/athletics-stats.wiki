@@ -27,3 +27,5 @@ Here are some helper pages I need to get this flying:
 * [Simple HTML DOM Parser](http://simplehtmldom.sourceforge.net/manual_api.htm)
 * [PdfToText](https://github.com/christian-vigh-phpclasses/PdfToText/blob/master/PdfToText.phpclass)
 
+## Automation
+* [Jenkins and GitHub](https://www.terlici.com/2015/09/29/automated-testing-with-node-express-github-and-jenkins.html)
