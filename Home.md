@@ -28,4 +28,5 @@ Here are some helper pages I need to get this flying:
 * [PdfToText](https://github.com/christian-vigh-phpclasses/PdfToText/blob/master/PdfToText.phpclass)
 
 ## Automation
+* [Travis](https://travis-ci.org/)
 * [Jenkins and GitHub](https://www.terlici.com/2015/09/29/automated-testing-with-node-express-github-and-jenkins.html)
