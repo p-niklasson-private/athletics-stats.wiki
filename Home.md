@@ -18,7 +18,7 @@ Here are some helper pages I need to get this flying:
 * [Interaction examples](https://developers.google.com/chart/interactive/docs/basic_interactivity)
 * [Charts and controls](https://developers.google.com/chart/interactive/docs/gallery/controls)
 * [Example of accessing Cell data](http://stackoverflow.com/questions/33416048/access-a-certain-cell-in-google-visualization-table)
-* [Using indexedDB with YDN library] (https://github.com/yathit/ydn-db/wiki/Getting-Started)
+* [Using indexedDB with YDN library](https://github.com/yathit/ydn-db/wiki/Getting-Started)
 
 ## Layout and graphics
 * [W3.CSS](http://www.w3schools.com/w3css/default.asp)
